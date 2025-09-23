@@ -136,7 +136,7 @@ nav:
   - Home: index.md
   - Estatística Descritiva:
     - 1. Introdução: ./classes/descritiva/introducao/main.md
-    - 2. Medidas Resumo: ./classes/descritiva/medidas_resumo/main.md
+    - 2. Medidas Resumo: ./classes/descritiva/medidas/main.md
     - 3. Visualização de Dados: ./classes/descritiva/visualizacao_dados/main.md
     - 4. Distribuições de Probabilidade: ./classes/descritiva/distribuicoes_probabilidade/main.md
     - 5. Amostragem e Estimação: ./classes/descritiva/amostragem_estimacao/main.md
@@ -153,9 +153,11 @@ nav:
     - 5. Estimação Pontual e Intervalar: ./classes/inferencial/estimacao_pontual_intervalar/main.md
     - 6. Testes de Hipóteses: ./classes/inferencial/testes_hipoteses/main.md
     - 7. Análise de Variância (ANOVA): ./classes/inferencial/anova/main.md
-    - 8. Regressão Linear Simples e Múltipla: ./classes/inferencial/regressao_linear_simples_multipla/main.md
-    - 9. Séries Temporais e Previsão: ./classes/inferencial/series_temporais_previsao/main.md
-    - 10. Exercícios: ./classes/inferencial/exercicios/main.md
+    - 8. Regressão Linear Simples: ./classes/inferencial/regressao_linear_simples/main.md
+    - 9. Regressão Linear Múltipla: ./classes/inferencial/regressao_linear_multipla/main.md
+    - 10. Regressão Logística: ./classes/inferencial/regressao_logistica/main.md
+    - 11. Séries Temporais e Previsão: ./classes/inferencial/series_temporais_previsao/main.md
+    - 12. Exercícios: ./classes/inferencial/exercicios/main.md
   - Classes:
     - 1. Concepts:
       - 1.1. Machine Learning: ./classes/concepts/ml/main.md
